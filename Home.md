@@ -1,4 +1,4 @@
-### 🖼️ Architecture Mapping: Complexity as a Vulnerability
+### Architecture Mapping: Complexity as a Vulnerability
 
 The diagram below maps the complexity of traditional "hard-shell" perimeter security, emphasizing why simple micro-segmentation with Docker and Virtual Boxes is difficult to scale without a unified Zero Trust model.
 
