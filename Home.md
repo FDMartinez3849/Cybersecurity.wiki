@@ -1,5 +1,5 @@
 
-<img width="1407" height="768" alt="Tri-Star Governance_Topolgy" src="https://github.com/user-attachments/assets/e585eef6-5d35-49df-9d18-38d6d939c05c" />
+
 ### Architecture Mapping: Complexity as a Vulnerability
 
 The diagram below maps the complexity of traditional "hard-shell" perimeter security, emphasizing why simple micro-segmentation with Docker and Virtual Boxes is difficult to scale without a unified Zero Trust model.
