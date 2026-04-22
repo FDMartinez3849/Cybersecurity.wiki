@@ -17,7 +17,8 @@ Traditional Network Architecture Diagram vs Zero Trust Model. The image shows th
 Now let's look at the **Tri-Star diagram**. This architecture removes the brittle perimeter and replaces it with identity-based micro-segmentation.
 
 <p align="center">
-  <img width="600" height="400" alt="Tri-Star Governance_Topolgy" src="https://github.com/user-attachments/assets/e585eef6-5d35-49df-9d18-38d6d939c05c" />Tri-Star Zero Trust Architecture Diagram
+  <img width="600" height="400" alt="Tri-Star Governance_Topolgy" src="https://github.com/user-attachments/assets/e585eef6-5d35-49df-9d18-38d6d939c05c" /></p>
+Tri-Star Zero Trust Architecture Diagram
 </p>
 
 > **Strategic Note:** In this model, the "Waffle" is no longer a manual struggle. Cloudflare and Aruba automate the isolation of our Docker containers and Virtual Boxes, ensuring that even if one cell is compromised, the rest of the district's infrastructure remains secure.
