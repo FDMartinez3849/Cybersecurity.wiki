@@ -6,6 +6,7 @@ Key Takeaways: Traditional Network Architecture Diagram vs Zero Trust Model. The
 > **Key takeaway:** Notice the sheer number of manual "choke points" and static rules needed to maintain isolation on the left, compared to the software-defined, automated integration on the right.
 
 
-<img width="400" height="200" alt="Gemini_Traditional Network architecture_Generated_Image_98tow98tow98tow9" src="https://github.com/user-attachments/assets/d78569b7-c0f1-4fd1-ba15-1e240c099769" />
+<p align="center">
+  <img width="400" height="200" alt="Gemini Traditional Network architecture_Generated_Image_98tow98tow98tow9" src="https://github.com/user-attachments/assets/d78569b7-c0f1-4fd1-ba15-1e240c099769" />
+</p>
 
-<img src="https://via.placeholder.com/600x300.png?text=Network+Topology+Placeholder" width="600">
