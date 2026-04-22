@@ -24,3 +24,26 @@ Tri-Star Zero Trust Architecture Diagram
 > **Strategic Note:** In this model, the "Waffle" is no longer a manual struggle. Cloudflare and Aruba automate the isolation of our Docker containers and Virtual Boxes, ensuring that even if one cell is compromised, the rest of the district's infrastructure remains secure.
 
 The Case for Change and Integration to the Tri-Star Plan
+
+That new Tri-Star Governance Framework diagram is sharp—it really highlights how the district moves from a "flat" network to an elite maturity state where mission-critical segments like Police Forensics and Fleet Transportation are completely isolated.
+
+To answer your question: the Tri-Star Plan overlays the legacy architecture without disruption because it acts as a "Virtual Overlay." You aren't ripping out cables or replacing every switch on day one; you are changing how traffic is authorized.
+
+Here is how that overlay works mechanically:
+
+1. The "Software-Defined" Bridge
+Instead of replacing your existing firewalls immediately, the Cloudflare ZTNA Edge creates a secure, encrypted tunnel from your current environment to the cloud.
+
+The Legacy Way: You had to open ports on your firewall to let people in.
+
+The Tri-Star Overlay: Your internal servers (or Docker containers) "reach out" to Cloudflare. This means the existing firewall stays in place, but you slowly stop using its VPN features in favor of the new tunnel.
+
+2. Identity-Based Micro-segmentation
+As seen in your second image, the "Lateral Movement Halted" section is key.
+
+Legacy: Once a person is on the VLAN, they can see everything.
+
+Tri-Star Overlay: You keep the VLANs for basic connectivity, but you layer Aruba Dynamic Segmentation and CrowdStrike on top. Even if two devices are on the same "District Transport Network," the Tri-Star overlay ensures they cannot talk to each other unless their identity and device health are verified.
+
+3. FIDO2 / YubiKey Enforcement
+The diagram shows that a "Stolen Laptop" results in "No Access without YubiKey." This overlay happens at the login level. You can roll this out department by department—starting with Transportation or Police—without affecting the rest of the school district's daily operations.
