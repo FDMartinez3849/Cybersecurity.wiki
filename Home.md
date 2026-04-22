@@ -2,7 +2,8 @@
 
 The diagram below maps the complexity of traditional "hard-shell" perimeter security, emphasizing why simple micro-segmentation with Docker and Virtual Boxes is difficult to scale without a unified Zero Trust model.
 
-> **Key Takeaway:**Traditional Network Architecture Diagram vs Zero Trust Model. The image shows the complexity of the Castle and Moat model, highlighting single points of failure like the VPN and NGFW, static VLANs, and the manual struggle of running the Google 'Waffle' with Docker and Virtual Machines. A second, cleaner diagram shows the Tri-Star alternative.
+> **Key Takeaway:**
+Traditional Network Architecture Diagram vs Zero Trust Model. The image shows the complexity of the Castle and Moat model, highlighting single points of failure like the VPN and NGFW, static VLANs, and the manual struggle of running the Google 'Waffle' with Docker and Virtual Machines. A second, cleaner diagram shows the Tri-Star alternative.
 Notice the sheer number of manual "choke points" and static rules needed to maintain isolation on the left, compared to the software-defined, automated integration on the right.
 
 
