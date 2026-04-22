@@ -10,7 +10,7 @@ Traditional Network Architecture Diagram vs Zero Trust Model. The image shows th
 
 
 <p align="center">
-  <img width="400" height="200" alt="Gemini Traditional Network architecture_Generated_Image_98tow98tow98tow9" src="https://github.com/user-attachments/assets/d78569b7-c0f1-4fd1-ba15-1e240c099769" />
+  <img width="400" height="400" alt="Gemini Traditional Network architecture_Generated_Image_98tow98tow98tow9" src="https://github.com/user-attachments/assets/d78569b7-c0f1-4fd1-ba15-1e240c099769" />
 </p>
 
 ## 🚀 The Future State: The Tri-Star Plan
