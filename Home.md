@@ -7,3 +7,5 @@ Key Takeaways: Traditional Network Architecture Diagram vs Zero Trust Model. The
 
 
 <img width="400" height="200" alt="Gemini_Traditional Network architecture_Generated_Image_98tow98tow98tow9" src="https://github.com/user-attachments/assets/d78569b7-c0f1-4fd1-ba15-1e240c099769" />
+
+<img src="https://via.placeholder.com/600x300.png?text=Network+Topology+Placeholder" width="600">
