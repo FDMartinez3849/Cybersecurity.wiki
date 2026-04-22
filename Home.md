@@ -11,3 +11,11 @@ Traditional Network Architecture Diagram vs Zero Trust Model. The image shows th
   <img width="400" height="200" alt="Gemini Traditional Network architecture_Generated_Image_98tow98tow98tow9" src="https://github.com/user-attachments/assets/d78569b7-c0f1-4fd1-ba15-1e240c099769" />
 </p>
 
+## 🚀 The Future State: The Tri-Star Plan
+Now let's look at the **Tri-Star diagram**. This architecture removes the brittle perimeter and replaces it with identity-based micro-segmentation.
+
+<p align="center">
+  <img width="600" src="https://via.placeholder.com/600x300.png?text=Tri-Star+Zero+Trust+Diagram+Coming+Soon" alt="Tri-Star Zero Trust Architecture Diagram" />
+</p>
+
+> **Strategic Note:** In this model, the "Waffle" is no longer a manual struggle. Cloudflare and Aruba automate the isolation of our Docker containers and Virtual Boxes, ensuring that even if one cell is compromised, the rest of the district's infrastructure remains secure.
