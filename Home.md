@@ -22,3 +22,5 @@ Tri-Star Zero Trust Architecture Diagram
 </p>
 
 > **Strategic Note:** In this model, the "Waffle" is no longer a manual struggle. Cloudflare and Aruba automate the isolation of our Docker containers and Virtual Boxes, ensuring that even if one cell is compromised, the rest of the district's infrastructure remains secure.
+
+The Case for Change and Integration to the Tri-Star Plan
