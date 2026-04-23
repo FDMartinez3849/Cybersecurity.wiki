@@ -12,6 +12,23 @@ This section documents the transition from legacy VPNs to **Cloudflare Zero Trus
 * **Identity Integration:** Synchronizing access policies with our hardware-backed MFA.
 * **Edge Security:** Leveraging the global network for DDoS protection and WAF.
 
+---
+
+# Strategic Summary: The Tri-Star Pillars
+*Use this section for quick navigation. Hover over any underlined term for a strategic definition.*
+
+| Pillar | Strategic Role | Key Outcome |
+| :--- | :--- | :--- |
+| **[Aruba](## "Dynamic Segmentation: Isolates network traffic to prevent a breach in one area from migrating to critical district data.")** | Infrastructure | **Lateral Movement Prevention** |
+| **[Cloudflare](## "Invisibility Layer: Uses outbound tunnels to hide assets from the public internet, eliminating inbound attack vectors.")** | Invisibility | **Attack Surface Elimination** |
+| **[CrowdStrike](## "Detection Layer: Real-time telemetry and EDR that automates threat response to maintain uptime.")** | Detection | **Self-Healing Resiliency** |
+| **[YubiKey](## "Identity Layer: Phishing-resistant hardware MFA that secures the human element against credential theft.")** | Identity | **Sovereign Access Control** |
+
+---
+
+### Governance & Compliance Links
+For a detailed mapping of how this technical architecture meets state and federal requirements, view our **[Governance Alignment](Governance-Alignment "Maps Tri-Star to NIST CSF 2.0, CISA, COBIT 2019, and Texas SB 820.")** page.
+
 ### 📁 Uploaded Assets
 * [Insert Video Link Here]
 * [Insert Diagram Link Here]
