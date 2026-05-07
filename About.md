@@ -10,14 +10,19 @@ AI-Driven Cybersecurity Architecture
 ### 🤖 AI-Driven Integration Points
 *Efficiency is achieved through automated orchestration, not administrative bloat.*
 
-* **CrowdStrike Falcon (Predictive AI):** * **Role:** Utilizes behavioral AI and machine learning to identify and kill threats *before* they execute.
+* ****CrowdStrike Falcon** (Predictive AI):** * **Role:** Utilizes behavioral AI and machine learning to identify and kill threats *before* they execute.
     * **Architecture:** Moves from signature-based "known threat" hunting to predictive anomaly detection.
-* **Cloudflare Global Edge (Algorithmic Routing):** * **Role:** Employs automated traffic analysis to neutralize DDoS attacks and BGP hijacking in real-time.
+* ****Cloudflare Global Edge** (Algorithmic Routing):** * **Role:** Employs automated traffic analysis to neutralize DDoS attacks and BGP hijacking in real-time.
     * **Architecture:** Automated "Dark Infrastructure" that adjusts its global routing table based on live threat telemetry.
-* **Aruba AI-Ops (Automated Orchestration):**
+* ****Aruba AI-Ops** (Automated Orchestration):**
     * **Role:** The **Mobility Conductor** uses AI-powered RF management and dynamic segmentation to optimize and secure the network layer without manual intervention.
     * **Architecture:** Real-time topology adjustments that isolate compromised segments instantly.
 
+The Fabric: AI-Driven Integration & Aruba AI-Ops
+
+Role: Efficiency is achieved through automated orchestration, not administrative bloat. The Mobility Conductor uses AI-powered RF management and Dynamic Segmentation to optimize and secure the network layer without manual intervention.
+
+Architecture: Real-time topology adjustments that isolate compromised segments instantly. This pillar acts as the connective tissue, ensuring that telemetry from the Endpoint and Edge results in immediate, automated infrastructure changes.
 ---
 
 ### 📉 The Architecture of Efficiency (SecROI)
