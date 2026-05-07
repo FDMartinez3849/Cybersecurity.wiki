@@ -28,5 +28,4 @@ By positioning as an **AI-Driven Architect**, we achieve three critical governan
 
 ---
 
-> ### Executive Summary for the Board
-> *"As an AI-driven architect, my goal is to deliver **Resilience as a Service**. The Tri-Star Plan is a machine-speed model designed to outpace modern threats, ensuring that our security posture evolves faster than the adversaries attacking us."*
+> *"As an AI-driven Cybersecurity Architect, my goal is to deliver **Resilience as a Service**. The Tri-Star Plan is a machine-speed model designed to outpace modern threats, ensuring that our security posture evolves faster than the adversaries attacking us."*
