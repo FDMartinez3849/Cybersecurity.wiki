@@ -1,4 +1,6 @@
 # The Tri-Star Blueprint: Strategic Risk Governance
+Cybersecurity Architecture | Strategic Governance Strategy
+---
 **Version:** 20.8 (Critical Vulnerability & CVE Integration)  
 **Author:** Frank David Martinez, Strategic Director  
 **Classification:** Strategic Board-Level Report
