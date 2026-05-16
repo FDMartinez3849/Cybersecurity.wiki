@@ -1,6 +1,12 @@
-<div style="font-family: Arial, sans-serif; background-color: #0f172a; padding: 25px; border-radius: 12px; color: #f8fafc; max-width: 900px;">
-  <h2 style="color: #38bdf8; border-bottom: 2px solid #334155; padding-bottom: 10px; margin-top: 0;">NIST SP 800-207 Compliance Architecture</h2>
-  <p style="color: #94a3b8; font-size: 14px;">Operationalizing the 7 Core Tenets of Zero Trust via the Tri-Star Plan (TSP) 4 Pillars.</p>
+
+
+<div align="center" style="width: 100%; margin: 20px 0;">
+  <div style="font-family: Arial, sans-serif; background-color: #0f172a; padding: 25px; border-radius: 12px; color: #f8fafc; max-width: 900px; text-align: left; margin: 0 auto;">
+    <h2 style="color: #38bdf8; border-bottom: 2px solid #334155; padding-bottom: 10px; margin-top: 0;">NIST SP 800-207 Compliance Architecture</h2>
+    <p style="color: #cbd5e1; font-size: 15px; margin-bottom: 15px;"><em>Citing NIST SP 800-207 moves the Tri-Star Plan from a great internal concept to an ironclad, compliant engineering strategy.</em></p>
+    <p style="color: #94a3b8; font-size: 14px;"><strong>Operationalizing the 7 Core Tenets of Zero Trust via the Tri-Star Plan (TSP) 4 Pillars.</strong></p>
+  </div>
+</div>
   
   <table style="width: 100%; border-collapse: collapse; margin-top: 20px; text-align: left;">
     <thead>
