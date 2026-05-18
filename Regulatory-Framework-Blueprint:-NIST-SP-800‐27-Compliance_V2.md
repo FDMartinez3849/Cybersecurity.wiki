@@ -1,7 +1,6 @@
 
-## Regulatory Framework Blueprint: NIST SP 800-207 Compliance
 
-## Regulatory Framework Blueprint: NIST SP 800-207 Compliance
+## Regulatory Framework Blueprint: NIST SP 800-207 Compliance_V2
 
 This framework maps the official federal tenets of Zero Trust Architecture (ZTA) against the dynamic control capabilities implemented within the Tri-Star Plan (TSP).
 
