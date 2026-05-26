@@ -1,10 +1,20 @@
 # Tri-Star Asset Management: TSP System Architecture
+   *Reference: TSP Asset Management System*
 
 **The Executive Objective**
 
-By structuring the Tri-Star Plan around a unified ingestion and automation engine, technical asset visibility transforms into comprehensive **Strategic Risk Governance**. This framework replaces static, manual spreadsheets with a resilient, self-auditing security ecosystem. When presenting to the School Board, trustees, and executive stakeholders, this architecture demonstrates complete administrative oversight—ensuring e.g., every Chromebook, workstation, switch, enterprise server, and school bus system is accounted for, tracked, and secured in real time against regulatory compliance standards.
+TSP is a synergistic framework that derives its asset management database, hybrid of network-based and dynamic WI-FI based, as a built-in byproduct of your existing security stack (Aruba, CrowdStrike, and Cloudflare). By structuring the Tri-Star Plan around a unified ingestion and automation engine, technical asset visibility transforms into comprehensive **Strategic Risk Governance**. This framework replaces static, manual spreadsheets with a resilient, self-auditing security ecosystem. When presenting to the School Board, trustees, and executive stakeholders, this architecture demonstrates complete administrative oversight—ensuring e.g., every Chromebook, workstation, switch, enterprise server, and school bus system is accounted for, tracked, and secured in real time against regulatory compliance standards.
 
 The **Total Solution Platform (TSP)** functions as a centralized hardware and software asset management and inventory repository. Rather than relying on static, manual data entries, the **Tri-Star Plan (TSP)** synthesizes live continuous insights across core architectural pillars—**Cloudflare, CrowdStrike, and Aruba**—to construct a real-time, authoritative inventory system. By utilizing a mix of active scanning (polling devices) and passive scanning (listening to network traffic), the TSP builds a live topology map and asset registry across physical, virtual, mobile, and IoT infrastructure.
+
+<h3 align="center">Structural Comparison Chart</h3>
+
+| Feature / Metric | Traditional ITAM (ServiceNow, Asset Panda, Lansweeper) | Tri-Star Plan (TSP) Framework Architecture |
+| :--- | :--- | :--- |
+| **Primary Mechanism** | **Siloed Software Agent / Scan:** Requires a dedicated software instance to maintain and reconcile inventory. | **Unified Ingestion:** Leverages native telemetry from your existing Aruba fabric, CrowdStrike agents, and Cloudflare edge. |
+| **Software Overhead Cost** | **High ($3,000 - $50,000+ annually):** Requires net-new annual capital or operational budget software expenditures. | **$0 Net-New Licensing:** Generated as an architecture byproduct. Maximizes existing **Return on Security Investment (ROSI)**. |
+| **Security Enforcement** | **Passive Ledger:** Alerts you that a rogue device is on the network, but cannot natively block or quarantine it. | **Active Enforcement:** Instantly triggers an *If-Then* response—quarantining switch ports or dropping Cloudflare access tokens. |
+| **Fleet & IoT Agility** | **Inconsistent:** Struggles with high-latency, intermittently connected roaming assets like the 80+ bus fleet or headless DVRs. | **Native Edge Profile:** Instantly logs assets via depot Wi-Fi handshakes or cellular handoffs using hardware MAC-to-VLAN mapping. |
 
 ---
 
