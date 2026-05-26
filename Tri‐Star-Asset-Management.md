@@ -7,6 +7,9 @@ TSP is a synergistic framework that derives its asset management database, hybri
 
 The **Total Solution Platform (TSP)** functions as a centralized hardware and software asset management and inventory repository. Rather than relying on static, manual data entries, the **Tri-Star Plan (TSP)** synthesizes live continuous insights across core architectural pillars—**Cloudflare, CrowdStrike, and Aruba**—to construct a real-time, authoritative inventory system. By utilizing a mix of active scanning (polling devices) and passive scanning (listening to network traffic), the TSP builds a live topology map and asset registry across physical, virtual, mobile, and IoT infrastructure.
 
+**Summary of How They Intersect**
+Think of the network as the brain and central nervous system of the TSP, while the Wi-Fi acts as the wireless sensors at the edge. The wired network framework establishes your isolated VLANs (like VLAN 40 - Fleet IoT for the Titans), and the Aruba Wi-Fi acts as the wireless gatekeeper that assigns mobile assets into those designated network segments the moment they come within range.
+
 <h3 align="center">Structural Comparison Chart</h3>
 
 | Feature / Metric | Traditional ITAM (ServiceNow, Asset Panda, Lansweeper) | Tri-Star Plan (TSP) Framework Architecture |
