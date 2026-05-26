@@ -1,5 +1,9 @@
 # Tri-Star Asset Management: TSP System Architecture
 
+**The Executive Objective**
+
+By structuring the Tri-Star Plan around a unified ingestion and automation engine, technical asset visibility transforms into comprehensive **Strategic Risk Governance**. This framework replaces static, manual spreadsheets with a resilient, self-auditing security ecosystem. When presenting to the School Board, trustees, and executive stakeholders, this architecture demonstrates complete administrative oversight—ensuring e.g., every Chromebook, workstation, switch, enterprise server, and school bus system is accounted for, tracked, and secured in real time against regulatory compliance standards.
+
 The **Total Solution Platform (TSP)** functions as a centralized hardware and software asset management and inventory repository. Rather than relying on static, manual data entries, the **Tri-Star Plan (TSP)** synthesizes live continuous insights across core architectural pillars—**Cloudflare, CrowdStrike, and Aruba**—to construct a real-time, authoritative inventory system. By utilizing a mix of active scanning (polling devices) and passive scanning (listening to network traffic), the TSP builds a live topology map and asset registry across physical, virtual, mobile, and IoT infrastructure.
 
 ---
@@ -97,9 +101,8 @@ By binding these disparate telemetry sources into a unified database, the Tri-St
 
 ---
 
-### 3. The Executive Objective
+### 3. 
 
-By structuring the Tri-Star Plan around a unified ingestion and automation engine, technical asset visibility transforms into comprehensive **Strategic Risk Governance**. This framework replaces static, manual spreadsheets with a resilient, self-auditing security ecosystem. When presenting to the School Board, trustees, and executive stakeholders, this architecture demonstrates complete administrative oversight—ensuring every Chromebook, workstation, switch, enterprise server, and school bus system is accounted for, tracked, and secured in real time against regulatory compliance standards.
 
 ## Section 2: Titan DVR IoT Inventory Master (Spreadsheet Data)
 
