@@ -15,7 +15,7 @@ Under FERPA, an "education record" includes any records directly related to a st
 * **Ridership Data:** Timestamps and geographic locations of where a specific minor enters and exits a vehicle.
 * **Biometric/Video Data:** AI-enabled video feeds that process student faces or behaviors.
 
-If an unauthorized third party, an unprivileged district employee, or an external threat actor accesses these logs, it constitutes a severe FERPA breach, threatening both student safety and federal funding.
+If an unauthorized third party, an unprivileged district employee, or an external threat actor accesses these logs, **it constitutes a severe FERPA** breach, threatening both student safety and federal funding.
 
 ## 2. How the Tri-Star Plan Enforces FERPA Compliance
 
